@@ -35,7 +35,7 @@ Updates the weather recommendation for an already existing plan that is saved in
 
 ## Testing
 The application can be tested manually by:
-1. Searching for a valid city or zipcode
+1. Searching for a valid city or ZIP code
 2. Selecting different activities
 3. Checking valid and invalid date ranges
 4. Saving an activity plan
