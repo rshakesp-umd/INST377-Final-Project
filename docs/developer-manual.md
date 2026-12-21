@@ -34,7 +34,7 @@ Adds a new activity plan to the Supabase database every time someone saves an ac
 Updates the weather recommendation for an already existing plan that is saved in Supabase
 
 ## Testing
-The application can be tested manually by:
+The application can be tested by:
 1. Searching for a valid city or ZIP code
 2. Selecting different activities
 3. Checking valid and invalid date ranges
