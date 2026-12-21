@@ -9,17 +9,6 @@ The Outdoor Activity Planner is a web application that was designed to help user
 - Microsoft Edge
 - Safari
 - Mozilla Firefox
-
-## Technologies Used
-- HTML
-- CSS
-- JavaScript
-- Node.js
-- Express.js
-- Supabase
-- Open-Mateo API
-- Chart.js
-- Flatpickr
   
 ## Deployed Application (Vercel Link)
 [Outdoor Activity Weather Planner](https://inst-377-final-project-sable.vercel.app/)
