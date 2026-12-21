@@ -143,8 +143,8 @@ app.get('/weather', async (req, res) => {
   }
 
   const geocodingUrl = `https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(location)}&count=1`;
-  const geocodingResponse = await fetch(geocodingUrl);
-  const geocodingData = await geocodingResponse.json();
+  const geocodingData = await fetch(geocodingUrl)
+    .then((response) => response.json());
 
   if (!geocodingData.results || geocodingData.results.length === 0) {
     console.log(`Location Not Found`);
@@ -159,8 +159,8 @@ app.get('/weather', async (req, res) => {
   const longitude = geocodingData.results[0].longitude;
 
   const forecastUrl = `https://api.open-meteo.com/v1/forecast?latitude=${latitude}&longitude=${longitude}&current=temperature_2m,apparent_temperature,precipitation,cloud_cover,wind_speed_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=auto&hourly=temperature_2m,precipitation_probability,wind_speed_10m,weather_code&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_speed_10m_max,weather_code&forecast_days=16`;
-  const forecastResponse = await fetch(forecastUrl);
-  const forecastData = await forecastResponse.json();
+  const forecastData = await fetch(forecastUrl)
+    .then((response) => response.json());
 
   const startIndex = forecastData.daily.time.indexOf(startDate);
   const endIndex = forecastData.daily.time.indexOf(endDate); 
