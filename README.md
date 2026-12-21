@@ -22,6 +22,7 @@ The Outdoor Activity Planner is a web application that was designed to help user
 - Flatpickr
   
 ## Deployed Application (Vercel Link)
+[Outdoor Activity Weather Planner](https://inst-377-final-project-sable.vercel.app/)
 
 ## Developer Manual
 [Developer Manual](docs/developer-manual.md)
