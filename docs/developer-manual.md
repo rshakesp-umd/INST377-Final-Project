@@ -7,8 +7,8 @@
 3. Open the project folder in Visual Studio Code
 4. Open an integrated terminal in the project directory
 5. Install the required dependencies using: npm install
-6. Create a supabase project and database table titles `plans`
-7. Create a `.env` fule in the root project directory containing: 
+6. Create a supabase project and database table titled `plans`
+7. Create a `.env` file in the project directory containing: 
     SUPABASE_URL=your_supabase_url
     SUPABASE_KEY=your_supabase_key
 
