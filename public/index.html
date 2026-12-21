@@ -1,0 +1,98 @@
+<html>
+    <head>
+        <title>Outdoor Activity Weather Planner</title>
+        <link rel="stylesheet" href="weatherPlan.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+        <script src="weatherPlan.js" defer></script>
+
+    </head>
+
+    <body>
+        <h1>Outdoor Activity Weather Planner</h1>
+
+        <nav id="main-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="plans.html">My Plans</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="help.html">Help</a></li>
+            </ul>
+        </nav>
+
+        <div id="weather-search">
+            <h2>Plan Your Outdoor Activity</h2>
+
+            <form id="weatherForm" onsubmit="getWeather(); return false;">
+                <div class="form-field">
+                    <label for="location">Location</label>
+                    <input type="text" id="location" name="location" placeholder="Enter city or ZIP code" required>
+                </div>
+                <div class="form-field">
+                    <label for="activity">Activity:</label>
+                    <select id="activity" name="activity" required>
+                        <option value="">Select an activity</option>
+                        <option value="hiking">Hiking</option>
+                        <option value="biking">Biking</option>
+                        <option value="camping">Camping</option>
+                        <option value="running">Running</option>
+                        <option value="walking">Walking</option>
+                        <option value="outdoorSports">Outdoor Sports</option>
+                        <option value="outdoorDining">Outdoor Dining</option>
+                        <option value="sightseeing">Sightseeing</option>
+                    </select>
+                </div>
+                <div class="form-field">
+                    <label for="startDate">Start Date:</label>
+                    <input type="text" id="startDate" name="startDate" placeholder="MM-DD-YYYY" required>
+                </div>
+                <div class="form-field">
+                    <label for="endDate">End Date:</label>
+                    <input type="text" id="endDate" name="endDate" placeholder="MM-DD-YYYY" required>
+                </div>
+                <button type="submit">Check Weather</button>
+            </form>
+        </div>
+        <!-- Weather Results -->
+        <div id="weatherResults">
+            <h2>Weather Results</h2>
+            <h3 id="weatherLocation"></h3>
+            <p id="temperature"></p>
+            <p id="feelsLike"></p>
+            <p id="precipitation"></p>
+            <p id="cloudCover"></p>
+            <p id="windSpeed"></p>
+            <h3 id="recommendation"></h3>
+
+            <button type="button" id="savePlanButton" onclick="savePlan()" disabled>
+                Save to My Plans
+            </button>
+        </div>
+
+        <!-- Hourly Weather Forecast -->
+        <div id="hourlyForecast">
+            <h2>Hourly Weather Forecast</h2>
+            <canvas id="weatherChart"></canvas>
+        </div>
+
+        <!-- Daily Weather Forecast -->
+        <div id="dailyForecast">
+            <h2>Daily Weather Forecast</h2>
+            <table id="forecastTable">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>High Temperature</th>
+                        <th>Low Temperature</th>
+                        <th>Precipitation Chance</th>
+                        <th>Wind Speed</th>
+                    </tr>
+                </thead>
+                <tbody id="forecastTableBody">
+                </tbody>
+            </table>
+        </div>
+
+    </body>
+</html>
